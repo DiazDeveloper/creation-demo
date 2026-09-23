@@ -1,0 +1,11 @@
+﻿bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+.DS_Store
+.idea/
+*.user
+.vs/
+config.bat
+node_modules
